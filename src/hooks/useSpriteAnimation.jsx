@@ -179,7 +179,7 @@ export function useSpriteAnimation(spritesheetUrl, animationState, options = {})
  * SpritePet component - renders a pet with spritesheet animation
  */
 export function SpritePet({ petId, animationState = 'idle', scale = 1, onEnded, paused = false, className = '', style: extraStyle = {}, ...qoderProps }) {
-  const spritesheetUrl = `/pets/${petId}/spritesheet.webp`
+  const spritesheetUrl = `${import.meta.env.BASE_URL}pets/${petId}/spritesheet.webp`
   const { style } = useSpriteAnimation(spritesheetUrl, animationState, { scale, onEnded, paused })
 
   return (
